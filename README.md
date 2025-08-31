@@ -1,1 +1,2 @@
-# Task-1-project-for-Cortex-Solution-Hub
+Framework used in that project :- React js <br>
+Tool Used :- Tailwind css
